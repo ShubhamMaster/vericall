@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0f1e">
+<title>VeriCall Studio - real-time deepfake detection for video calls</title>
+<meta name="description" content="Explore the trained VeriCall deepfake detector: replay real per-frame model outputs, robustness under call-channel degradations, latency, and live detection.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234cc9f0'/%3E%3Cpath d='M9 16l5 5 9-10' stroke='%2306101f' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+<div class="shell">
+  <nav class="nav" aria-label="Main">
+    <div class="brand"><span class="logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><span>VeriCall<small class="muted">STUDIO</small></span></div>
+    <a class="item" href="#/overview" data-route="overview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg><span>Overview</span></a>
+    <a class="item" href="#/monitor" data-route="monitor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span>Monitor</span></a>
+    <a class="item" href="#/robustness" data-route="robustness"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Robustness</span></a>
+    <a class="item" href="#/performance" data-route="performance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 13l4-4M9 3h6"/></svg><span>Speed</span></a>
+    <a class="item" href="#/live" data-route="live"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10l6-4v12l-6-4"/><rect x="2" y="6" width="13" height="12" rx="2"/></svg><span>Live</span></a>
+    <a class="item" href="#/about" data-route="about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h12a4 4 0 014 4v12H8a4 4 0 01-4-4z"/><path d="M8 9h8M8 13h6"/></svg><span>Paper</span></a>
+    <div class="spacer"></div>
+    <div class="status-chip" id="live-chip"><span class="dot"></span><span>Checking engine…</span></div>
+  </nav>
+  <main id="view" tabindex="-1"><div class="skeleton"></div></main>
+</div>
+<div id="tip" class="tip" hidden></div>
+<noscript><p style="padding:20px">VeriCall Studio needs JavaScript.</p></noscript>
+<script src="/static/js/charts.js"></script>
+<script src="/static/js/app.js"></script>
+<script src="/static/js/alerts.js"></script>
+<script src="/static/js/page_overview.js"></script>
+<script src="/static/js/page_monitor.js"></script>
+<script src="/static/js/page_robustness.js"></script>
+<script src="/static/js/page_performance.js"></script>
+<script src="/static/js/page_live.js"></script>
+<script src="/static/js/page_about.js"></script>
+<script>VC.start();</script>
+</body>
+</html>

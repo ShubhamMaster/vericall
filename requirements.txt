@@ -1,0 +1,16 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+numpy>=1.26
+scipy>=1.11            # only for tools/build_data.py
+# Live detection (needs the trained weights, see weights/README.md):
+torch>=2.2
+torchvision>=0.17
+opencv-python-headless>=4.8
+# Optional second detector for AI-generated / animated video (python tools/get_second_detector.py):
+transformers>=4.51,<5
+huggingface_hub>=0.23
+pillow>=10
+# Tests:
+pytest>=8
+httpx>=0.27
