@@ -1,0 +1,8 @@
+{
+ "imgs": [
+  "E:/Reaserch_Paper_work/VeriCall_Realtime_Deepfake_Detection/FINAL_PAPER/6_Project_Poster/assets/studio_monitor_alert.png",
+  "E:/Reaserch_Paper_work/VeriCall_Realtime_Deepfake_Detection/FINAL_PAPER/6_Project_Poster/assets/studio_robustness.png"
+ ],
+ "w_cm": 5.7,
+ "caption": "VeriCall Studio app: live alert (left), AUC per channel (right)"
+}

@@ -1,0 +1,15 @@
+[  0.0s] VeriCall Studio. Real time deepfake detection for video calls.
+
+[  4.4s] VeriCall scores the face in a call four times a second and raises an alarm. At original quality, the AUC on Celeb D F version two is about ninety nine point nine percent, an in dataset upper bound.
+
+[ 14.5s] The Monitor replays real model outputs through the alarm rule at call speed. On this manipulated clip, the alert fires within a second.
+
+[ 25.5s] Now a genuine clip. The evidence stays low, and no alert is raised.
+
+[ 32.1s] The key idea: a detector must survive call compression and low light. On the dark, noisy stream, MobileNet V3 AUC rises from eighty six point five to ninety three point five percent with call channel training.
+
+[ 42.6s] And it is fast: about nineteen milliseconds per face on a laptop CPU, against a budget of two hundred fifty.
+
+[ 48.6s] The Live page runs the trained weights on a webcam, video or image, and states what it cannot check.
+
+[ 53.9s] Measured on Celeb D F version two with simulated call channels. A flag is a reason for a second check, not proof.

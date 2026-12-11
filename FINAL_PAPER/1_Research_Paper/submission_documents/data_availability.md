@@ -3,8 +3,7 @@
 The experiments use one public research dataset under its terms of use: Celeb-DF v2 (access by request to its
 authors). The authors do not redistribute any video or face crop. The code, the channel definitions (exact FFmpeg
 settings), the per-frame scores of every trained model, the alarm parameters and the scripts that turn them into every
-table and figure are available at TODO-repository-URL. Trained weights are available from the authors on request for
-research use.
+table and figure are available from the authors on request for research use, as are the trained weights.
 
 Notes for the authors (not part of the statement):
 - Do not publish the dataset download links you received, the videos, or the face crops (`faces/` on Drive).

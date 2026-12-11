@@ -12,14 +12,14 @@
 
 | Macro | Currently | Replace with |
 |---|---|---|
-| `\studentA` … `\studentD` | blank line | each student's name, e.g. `Mr. FIRSTNAME SURNAME` |
-| `\prnA` … `\prnD` | blank line | each student's PRN |
-| `\guidename` | blank line | the university project guide's title and name |
+| `\studentA` … `\studentD` | filled 11 Dec 2026 (Aditya Dilip Chaudhari, Sami Arif Patel, Pushkar Sachin Ingale, Ghanshyam Uma Sahani) | add "Mr." if the college format wants it |
+| `\prnA` … `\prnD` | filled 11 Dec 2026 (230105131025, 230105131072, 230105131026, 230105131087) | - |
+| `\guidename` | Dr. Umesh Pawar (filled 11 Dec 2026) | - |
 | `\hodname` | blank line | Head of Department's name |
 | `\deanname`, `\deantitle` | blank line, "Dean" | Dean/Director name and exact title |
 | `\degree`, `\branch`, `\school` | B.Tech, Computer Science and Engineering, School of Engineering and Technology | as per your programme |
 
-**No student or guide names are known to this project folder, so none are printed.** A team of three: delete the
+**Student names, PRNs and the guide (Dr. Umesh Pawar) were supplied on 11 Dec 2026 and entered; HoD and Dean are still blank.** A team of three: delete the
 `\studentD` lines in `report/parts_src/front.in.tex` (title page, certificate, acknowledgement) and set
 `\newcommand{\studentD}{}` in `main.tex`. The team-structure table (Chapter 6) has a blank "Member" column.
 

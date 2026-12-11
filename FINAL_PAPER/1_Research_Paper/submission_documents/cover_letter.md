@@ -18,4 +18,5 @@ The manuscript is original, is not under consideration elsewhere, and all author
 and of the experiment code were prepared with the assistance of an AI system; this is disclosed in the Acknowledgment.
 The dataset is used under its terms, and no face-manipulation tool is released.
 
-[Corresponding author, affiliation, e-mail]
+Authors: Aditya Dilip Chaudhari (adityachaudhari08746@gmail.com), Sami Arif Patel (samipatel5556@gmail.com), Pushkar Sachin Ingale (ingalepushkar1@gmail.com), Ghanshyam Uma Sahani (ghanshyamsahani755@gmail.com) and Umesh Pawar (umesh.pawar@sandipuniversity.edu.in), Department of Computer Science and Engineering, Sandip University, Nashik, India.
+Corresponding author: [to be chosen by the team; guide: Dr. Umesh Pawar, umesh.pawar@sandipuniversity.edu.in]

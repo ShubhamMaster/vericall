@@ -1,0 +1,82 @@
+{
+ "title": "VERICALL: REAL-TIME DEEPFAKE DETECTION IN VIDEO CONFERENCING",
+ "subtitle": "Passive detection of manipulated faces under simulated call-channel degradations  |  Project Stage I",
+ "team": "Aditya Dilip Chaudhari  PRN: 230105131025\nSami Arif Patel  PRN: 230105131072\nPushkar Sachin Ingale  PRN: 230105131026\nGhanshyam Uma Sahani  PRN: 230105131087",
+ "guide": "Dr. Umesh Pawar\nDepartment of Computer Science and Engineering, Sandip University, Nashik\numesh.pawar@sandipuniversity.edu.in",
+ "domain": "Artificial Intelligence / Computer Vision: deepfake detection and video-call security",
+ "coguide": "Not applicable",
+ "font_pt": 11,
+ "s01": [
+  "Face-swap tools make a face in a video call unreliable proof of identity. Detectors are scored on clean offline clips, but a call delivers a shrunk, re-encoded, sometimes dark picture. VeriCall is a lightweight passive detector on the received video with a preset false-alarm level, tested through six simulated call channels."
+ ],
+ "s02": [
+  "Fake faces can impersonate callers in interviews and payments.",
+  "- Benchmark AUC does not describe the picture received in a call.",
+  "- A threshold fixed beforehand may fail on a poor channel.",
+  "- Strong detectors are too heavy beside a call client on a laptop."
+ ],
+ "s03": [
+  "**Aim:** build and measure a lightweight, passive, receiver-side detector (sample, face crop, classify, alarm) under call-like channels.",
+  "- Train EfficientNet-B0 and MobileNetV3-L, standard vs call-channel augmentation, 3 seeds.",
+  "- Test through real H.264 / VP8 re-encodes.",
+  "- Tune alarm rules on validation videos only, then freeze them.",
+  "- Measure time to decision and laptop cost; report limits."
+ ],
+ "s04": [
+  "**Existing:** benchmarks (FaceForensics++, Celeb-DF, DFDC), frame-level CNNs, active call checks, FakeBuster. **Gaps:**",
+  "- Scored at release quality, not on bitrate-capped call encodes.",
+  "- AUC instead of decisions with a threshold fixed in advance.",
+  "- One verdict per clip; little on time to decision and laptop cost.",
+  "- No controlled channel study of a passive call detector."
+ ],
+ "s05": [
+  "- **Sample** at 4 fps; **detect** the largest face (YuNet), 1.3x square crop, 224 x 224; **score** with a mobile CNN (one logit per frame).",
+  "- **Augment** training: down-scaling, JPEG, brightness, blur, noise.",
+  "- **Decide** with CUSUM, single-frame or 2-s-mean rule; threshold for 5% false alarms on validation videos, then frozen.",
+  "- **Test** on the Celeb-DF v2 official list through 6 channels (360p 1 Mb/s and 400 kb/s, VP8, 15 fps, dark + noise, 180p 150 kb/s)."
+ ],
+ "s06": [
+  {
+   "img": "E:/Reaserch_Paper_work/VeriCall_Realtime_Deepfake_Detection/FINAL_PAPER/6_Project_Poster/assets/vericall_pipeline.png",
+   "w_cm": 10.6
+  }
+ ],
+ "s07": [
+  "- **Models:** EfficientNet-B0, MobileNetV3-Large (ImageNet weights)",
+  "- **Python:** PyTorch, torchvision, NumPy, SciPy, scikit-learn, Matplotlib",
+  "- **Video:** OpenCV (YuNet face detector), FFmpeg (libx264, libvpx)",
+  "- **Data:** Celeb-DF v2 (public, on request)",
+  "- **Compute:** free Google Colab T4 GPU; 15 W laptop CPU for latency timing",
+  "- **Reproducibility:** resumable Colab notebook; every number generated from saved outputs",
+  "- **App:** VeriCall Studio web app (FastAPI, WebSocket, JavaScript): replays stored results, scores webcam / uploaded video, pop-up alerts; 38 pytest tests"
+ ],
+ "s08": [
+  "- **Original quality:** AUC 99.89-99.99% (in-dataset upper bound).",
+  "- **Channels:** 360p codec-only costs at most 0.22 points; 180p and dark cost far more (dark: -13.5 points). Augmentation recovers 7.0 and 1.5 points (MobileNetV3-L).",
+  "- **Silent failure:** frozen CUSUM alarm flags 99.9% of fakes at original quality but 17.4% on dark (at most 4.1% false alarms).",
+  "- **Cost:** 19.4 ms per face, two laptop threads. **Limits:** Celeb-DF only; simulated channels.",
+  {
+   "imgs": [
+    "E:/Reaserch_Paper_work/VeriCall_Realtime_Deepfake_Detection/FINAL_PAPER/6_Project_Poster/assets/studio_monitor_alert.png",
+    "E:/Reaserch_Paper_work/VeriCall_Realtime_Deepfake_Detection/FINAL_PAPER/6_Project_Poster/assets/studio_robustness.png"
+   ],
+   "w_cm": 5.7,
+   "caption": "VeriCall Studio app: live alert (left), AUC per channel (right)"
+  }
+ ],
+ "s09": [
+  "Weeks 1-19, 3 Aug - 10 Dec 2026 (Stage I report):",
+  "- **Aug:** topic, problem, synopsis; literature survey",
+  "- **Sep:** requirements, dataset study; system design",
+  "- **Oct:** pipeline implementation; alarm rules, latency",
+  "- **Nov:** Colab notebook, 12 training runs; analysis, paper",
+  "- **Nov-Dec:** reports, log book, final package"
+ ],
+ "s10": [
+  "[1] Y. Li, X. Yang, P. Sun, H. Qi, and S. Lyu, \"Celeb-DF: A large-scale challenging dataset for deepfake forensics,\" in Proc. IEEE/CVF CVPR, Jun. 2020, pp. 3204-3213.",
+  "[2] V. Mehta, P. Gupta, R. Subramanian, and A. Dhall, \"FakeBuster: A deepfakes detection tool for video conferencing scenarios,\" in Proc. ACM IUI '21, Apr. 2021, pp. 61-63.",
+  "[3] E. S. Page, \"Continuous inspection schemes,\" Biometrika, vol. 41, no. 1-2, pp. 100-115, 1954."
+ ],
+ "min_row_twips": 800,
+ "title_pt": 20
+}

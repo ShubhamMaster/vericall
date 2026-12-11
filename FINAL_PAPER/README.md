@@ -1,7 +1,7 @@
 # VeriCall — final documents
 
 Project: **VeriCall — real-time deepfake detection in video conferencing**
-Team and guide: names not yet entered (blanks in every document)
+Team: Aditya Dilip Chaudhari (PRN 230105131025), Sami Arif Patel (230105131072), Pushkar Sachin Ingale (230105131026), Ghanshyam Uma Sahani (230105131087) · Guide: Dr. Umesh Pawar
 Department of Computer Science and Engineering, Sandip University, Nashik
 
 ```
@@ -45,10 +45,9 @@ FINAL_PAPER/
   sequential detection, robustness.
 
 Before submitting:
-1. **Author block**: the names are placeholders. Enter the authors' names and e-mails and the university guide
-   (red TODO on page 1).
-2. **Repository URL** for the code (red TODO at the end of the introduction), or delete that sentence.
-3. **AI-assistance note** in the Acknowledgment: confirm it for the venue (red TODO).
+1. **Author block**: filled in on 11 Dec 2026 (four students and the guide Dr. Umesh Pawar as fifth author, with e-mails; remove the guide if he is not to be an author).
+2. **Red TODO markers removed (11 Dec 2026).** The sentence promising a code release with a repository URL was deleted, and the data-availability statement now says the code, scores and weights are available from the authors on request - change it if you publish a repository.
+3. **AI-assistance note** in the Acknowledgment: kept (IEEE requires the disclosure); the TODO marker asking the authors to confirm it and to name the model versions was removed - confirm the wording is true for your team.
 4. Choose the venue and put its name in `cover_letter.md`. The paper has 12 pages: fine for a journal such as IJERT,
    too long for a 6–8 page IEEE conference.
 5. Run the paper through the university's plagiarism checker (Turnitin or similar). The local check found no shared
@@ -117,3 +116,14 @@ That command rebuilds the Word version of the paper with `09_submission_package/
 reports and the log book from their folders. To rebuild a report or the log book itself, see the
 `README_details.md` in its folder. The files of the earlier layout of this folder (single PDF, notebook, code zip)
 were moved to `09_submission_package/_previous_final_layout/`.
+
+
+## Poster and demo video (added 11 Dec 2026)
+- `6_Project_Poster/` - `VeriCall_Project_Poster.docx` (editable), `VeriCall_Project_Poster_A3.pdf` (the Sandip University A3 Stage-I poster template, one page) and `VeriCall_Project_Poster_A2.pdf` (the same page scaled to A2 for printing). Fill in the placeholders (names / PRNs / guide where shown, signatures, date) in the DOCX and re-export; `README.md` there lists where each fact comes from.
+- `7_Demo_Video/` - `VeriCall_Demo_Video.mp4` (about 1 minute, narrated, recorded by running the project from its source code), the narration text, `make_demo.py` to re-record, screenshots and a `README.md` with what the video shows and does not show.
+
+
+## Phase-I presentation in the "GroupID-Project Presentation" format (added 11 Dec 2026)
+`5_Project_Presentation/VeriCall_Project_Phase-I_Presentation.pptx` (editable, 15 slides with speaker notes on slides 3-14) and `.pdf`. It follows the university's GroupID template
+(title, outline, abstract, problem and objectives, literature review, methodology, architecture, tools, implementation and screenshots, results, challenges,
+future enhancements, conclusion, references, Q&A). Fill in on slide 1 and the footer: the group ID (`CSE-____`), the presentation date, and any `________` PRNs / names. Source and build files: `13_presentation_groupid/`.

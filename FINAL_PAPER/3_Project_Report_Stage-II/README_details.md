@@ -37,7 +37,7 @@ changes are listed in `tools/_edits/stage2_wording.json`, the Stage-II abstract 
 Charts: `03_experiments/code/make_report_figures.py` → `07_figures_tables/report_figs/`.
 
 ## Blanks to fill in
-The same as in Stage I: student names, PRNs, the guide, HoD and Dean (macros at the top of `report/main.tex`, or type
+Student names, PRNs and the guide were filled in on 11 Dec 2026. Still blank, as in Stage I: HoD and Dean (macros at the top of `report/main.tex`, or type
 over `____________` in Word) and the Member column of the team table (Chapter 6). In Annexure B, add the plagiarism
 percentages. The Gantt chart (Chapter 6) is the plan; adjust it to what the team really did.
 

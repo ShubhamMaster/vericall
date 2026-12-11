@@ -18,8 +18,7 @@ For each yellow entry:
    approval and so on.
 2. Remove the highlight (Home → Text Highlight Color → No Color).
 
-Also delete the yellow note on page 2, and fill in the students' names, the PRNs and the project guide's name
-(they are blank: no names are recorded in this project folder).
+Also delete the yellow note on page 2, (the students' names, PRNs and the guide, Dr. Umesh Pawar, were filled in on 11 Dec 2026).
 
 Text without highlight comes from dated records in the project work log (`PROGRESS.md`): 22 Nov, 23 Nov and
 8 Dec 2026. The guide's remarks and the signatures are left blank, to be written by hand.
@@ -27,4 +26,4 @@ Text without highlight comes from dated records in the project work log (`PROGRE
 Rebuild with `python -X utf8 12_log_book/make_log_book.py`, then
 `powershell -ExecutionPolicy Bypass -File ..\_tools\update_docx_fields.ps1 12_log_book\VeriCall_Project_Log_Book.docx`
 and rename the `*.word_check.pdf` it writes to `VeriCall_Project_Log_Book.pdf`. Rebuilding overwrites any edits made
-in Word, so put names and corrected entries into the script (`STUDENTS`, `GUIDE`, `WEEKS`) if you want to rebuild.
+in Word, so put names and corrected entries into the script (`STUDENTS`, `PRNS`, `GUIDE`, `WEEKS`) if you want to rebuild.
