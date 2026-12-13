@@ -27,3 +27,8 @@ Rebuild with `python -X utf8 12_log_book/make_log_book.py`, then
 `powershell -ExecutionPolicy Bypass -File ..\_tools\update_docx_fields.ps1 12_log_book\VeriCall_Project_Log_Book.docx`
 and rename the `*.word_check.pdf` it writes to `VeriCall_Project_Log_Book.pdf`. Rebuilding overwrites any edits made
 in Word, so put names and corrected entries into the script (`STUDENTS`, `PRNS`, `GUIDE`, `WEEKS`) if you want to rebuild.
+
+## Blank Word copy + reference PDF (updated 13 Dec 2026)
+- `VeriCall_Project_Log_Book.docx` is now the **blank** log book: cover, project details, week numbers and dates are printed; the **Work carried out**, **Guide's remarks** and **Guide's signature** columns are empty with extra row height. Print it and write the entries by hand.
+- `VeriCall_Project_Log_Book.pdf` is the **reference copy**: it has the drafted weekly entries (yellow = drafted from the plan, check against what the team really did) and an *Instructions for the team* block on page 2.
+- The filled, editable Word version is kept in `E:\Reaserch_Paper_work\<project>\12_log_book\` (the build script there still produces the filled version).
