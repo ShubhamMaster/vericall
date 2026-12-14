@@ -16,7 +16,7 @@ run (code version 2026-11-23a, Celeb-DF v2, 12 trained models); nothing is inven
 ## Run it
 
 ```powershell
-cd "E:\Final Year Projects\Hrushikesh Hire\VeriCall_Studio"
+cd "E:\Final Year Projects\Pushkar Ingale\VeriCall_Studio"
 pip install -r requirements.txt
 python -m uvicorn app.main:app --port 8765        # or double-click run.bat
 ```
